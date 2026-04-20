@@ -1,9 +1,7 @@
 # mne-eeg1200a-reader
-A lightweight MNE extension that enables reading Nihon Kohden EEG-1200A files in Python.
-# mne-eeg1200a-reader
 
 A lightweight MNE extension for reading Nihon Kohden EEG-1200A files in Python.
-
+Based on and intended for integration with [MNE-Python](https://github.com/mne-tools/mne-python).
 ## Overview
 This repository contains a single module:
 
